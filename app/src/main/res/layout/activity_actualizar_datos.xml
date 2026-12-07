@@ -39,7 +39,7 @@
                 android:text="Nombre"
                 android:textSize="16sp"
                 android:textStyle="bold"
-                android:layout_margin="20dp"/>
+                android:layout_margin="20dp" />
 
             <androidx.core.widget.NestedScrollView
                 android:layout_width="match_parent"
@@ -62,7 +62,7 @@
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:drawableStart="@drawable/ic_user"
-                            android:hint="Nombre"/>
+                            android:hint="Nombre" />
                     </com.google.android.material.textfield.TextInputLayout>
 
                     <!--TextFiel Telefono-->
@@ -78,7 +78,7 @@
                             android:drawableStart="@android:drawable/sym_action_call"
                             android:hint="Telefono"
                             android:inputType="phone"
-                            android:maxLength="10"/>
+                            android:maxLength="10" />
                     </com.google.android.material.textfield.TextInputLayout>
 
                     <!--TextFiel Gmail-->
@@ -94,7 +94,7 @@
                             android:layout_height="wrap_content"
                             android:drawableStart="@drawable/googleg_standard_color_18"
                             android:enabled="false"
-                            android:hint="Correo"/>
+                            android:hint="Correo" />
                     </com.google.android.material.textfield.TextInputLayout>
 
                 </LinearLayout>

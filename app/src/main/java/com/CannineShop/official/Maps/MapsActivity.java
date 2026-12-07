@@ -22,7 +22,7 @@ public class MapsActivity extends FragmentActivity implements OnMapReadyCallback
 
     GoogleMap mMap;
     ActivityMapsBinding binding;
-    Button myTypeBtn,MyTypeBtn2,MyTypeBtn3;
+    Button myTypeBtn, MyTypeBtn2, MyTypeBtn3;
     public static int zoomOut = R.anim.zoom_out;
 
     @Override
@@ -67,19 +67,19 @@ public class MapsActivity extends FragmentActivity implements OnMapReadyCallback
         mMap.moveCamera(CameraUpdateFactory.newLatLng(sydney));*/
     }
 
-    public void miSitio(GoogleMap googleMap){
+    public void miSitio(GoogleMap googleMap) {
         mMap = googleMap;
-        final LatLng punto1 = new LatLng(4.6733086,-74.1123841);
+        final LatLng punto1 = new LatLng(4.6733086, -74.1123841);
         mMap.addMarker(new MarkerOptions().position(punto1).title("Fundacion Corazon Peludito"));
         mMap.moveCamera(CameraUpdateFactory.newLatLng(punto1));
 
 
-        final LatLng punto2 = new LatLng(4.6545505,-74.0649343);
+        final LatLng punto2 = new LatLng(4.6545505, -74.0649343);
         mMap.addMarker(new MarkerOptions().position(punto2).title("Centro de Adopción Amor Animal").icon(BitmapDescriptorFactory.defaultMarker(BitmapDescriptorFactory.HUE_AZURE)));
         mMap.moveCamera(CameraUpdateFactory.newLatLng(punto2));
 
 
-        final LatLng punto3 = new LatLng(4.7176354,-74.2051707);
+        final LatLng punto3 = new LatLng(4.7176354, -74.2051707);
         mMap.addMarker(new MarkerOptions().position(punto3).title("Fundacion Huellas Huerfanas").icon(BitmapDescriptorFactory.defaultMarker(BitmapDescriptorFactory.HUE_ORANGE)));
         mMap.moveCamera(CameraUpdateFactory.newLatLng(punto3));
 
